@@ -1,0 +1,85 @@
+body{
+    height: 100vh;
+    /* background: linear-gradient(45deg, rgb(253, 135, 1), white); */
+    background-color: rgb(216, 64, 9);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    
+}
+.app{
+    text-align: center;
+    background-color: white; 
+    width: 450px;
+    height: max-content;
+    padding: 80px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border-radius: 10px;
+    box-shadow: 5px 5px 20px rgba(5, 0, 24, 0.884);
+    
+    
+}
+.enterTask{
+    /* width: 80%; */
+    display: flex;
+    justify-content: center;
+    
+    
+}
+input{
+    padding: 10px;
+    border: 3px solid;
+    width: 70%;
+}
+.enterTask button{
+    width: 25%;
+}
+button{
+    padding: 10px;
+    margin-left: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.editBtn{
+    background-color: blue;
+}
+.editBtn:hover{
+    background-color: rgb(77, 77, 184);
+    padding: 10px 20px;
+}
+.deleteBtn{
+    background-color: red;
+}
+.deleteBtn:hover{
+    background-color: rgb(192, 127, 127);
+    padding: 10px 20px;
+}
+ul{
+    
+    display: flex;
+    flex-direction: column;
+    
+    justify-content: center; 
+    list-style: none;
+
+}
+li{
+    width: 90%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color:rgb(207, 207, 221);
+    padding:10px;
+    border-radius: 5px;
+    margin-bottom: 5px;
+  
+    
+}
+/* li button{
+    padding:10px;
+    
+} */
